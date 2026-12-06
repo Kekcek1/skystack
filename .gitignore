@@ -1,0 +1,22 @@
+# Build output
+.gradle/
+build/
+app/build/
+_build/
+_wip/
+*.iml
+.idea/
+
+# Local machine / secrets
+local.properties
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Release artifacts
+dist/

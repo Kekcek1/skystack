@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      GOOGLE ADMOB CONFIGURATION
+      ==========================
+      These are Google's official TEST ids. They always return test ads and
+      MUST be replaced with your own ids from https://admob.google.com before
+      uploading the app to Google Play.
+
+      Replace all four values:
+        1. admob_app_id          (Apps -> your app -> App settings)
+        2. admob_rewarded_id     (Ad units -> Rewarded)
+        3. admob_interstitial_id (Ad units -> Interstitial)
+        4. admob_banner_id       (Ad units -> Banner)
+
+      Keeping test ids in a production release violates AdMob policy and
+      generates no revenue.
+    -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_rewarded_id" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    <string name="admob_interstitial_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      ANONYMOUS GLOBAL LEADERBOARD
+      ============================
+      Backend: a Google Apps Script Web App (see server/Code.gs and
+      server/README.md). Players do NOT sign in and no account data is sent:
+      only a random display name (SKY-123456), score and timestamp.
+
+      1. Create the Google Sheet + Apps Script as described in server/README.md.
+      2. Deploy the Web App with access "Anyone".
+      3. Paste the /exec URL and the same SECRET as in Code.gs below.
+      4. Rebuild the APK/AAB. While these values are placeholders the app shows
+         the offline local top only and never calls the network.
+    -->
+    <string name="global_leaderboard_url" translatable="false">REPLACE_WITH_APPS_SCRIPT_URL</string>
+    <string name="global_leaderboard_secret" translatable="false">REPLACE_WITH_RANDOM_SECRET</string>
+</resources>
