@@ -18,7 +18,7 @@
 - [x] Store-ассеты: icon 512, feature graphic 1024×500, 6 скриншотов 1080×1920, тексты RU/EN.
 - [x] Политика конфиденциальности RU/EN, Data safety/Content rating черновики.
 - [x] Тесты API 26 (1080×1920 и 360 dp) и API 35 (1080×2400), AAB → universal APK.
-- [x] Документация: `README.md`, `ПУБЛИКАЦИЯ.md`, `docs/05_Play_Market_Release.md`, `docs/06_Тесты_1.1.md`, `docs/07_Финальная_проверка.md`, `server/README.md`.
+- [x] Документация: `README.md`, `ПУБЛИКАЦИЯ.md`, `docs/evidence`, `server/README.md`.
 
 ## Артефакты
 
@@ -33,9 +33,9 @@
 | Политика | `store/privacy-policy-ru.html`, `store/privacy-policy-en.html` |
 | Политика онлайн | https://telegra.ph/Politika-konfidencialnosti--SKYSTACK-11-08 |
 | Backend лидерборда | `server/Code.gs`, `server/README.md` |
-| Инструкция релиза | `docs/05_Play_Market_Release.md` |
-| Тесты | `docs/06_Тесты_1.1.md` |
-| Финальная проверка | `docs/07_Финальная_проверка.md` |
+| Подробный релиз | `ПУБЛИКАЦИЯ.md` |
+| Тесты | `docs/evidence` |
+| Финальная проверка | `docs/evidence` |
 
 ## Версия и подпись
 
@@ -64,7 +64,7 @@
 
 ## Технические заметки
 
-- Gradle wrapper 8.14.3 + AGP 8.13.2; Gradle user home в `G:\_Cache\gradle-home`, вне папки проекта и вне AppData.
+- Gradle wrapper 8.14.3 + AGP 8.13.2; Gradle user home в `G:\_Cache\gradle-home` (создаёт скрипт сборки).
 - ASCII-junction `G:\_skystack_pm` для aapt2.
 - Тестовая реклама на эмуляторе не заполняется; это не ошибка кода.
 - Debug-хук для симуляции награды использовался при тестах и **удалён** из финальной сборки.
